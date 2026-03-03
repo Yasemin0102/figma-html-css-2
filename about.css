@@ -1,0 +1,377 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.contayner {
+    width: 100%;
+    height: 110vh;
+}
+
+.block1 {
+    width: 100%;
+    height: 100%;
+    background-image: url(./unsplash_rjfOdiB7k-E.png);
+    background-size: cover;
+}
+
+nav {
+    width: 100%;
+    height: 13%;
+    background-color: rgba(9, 17, 105, 0.522);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding: 15px;
+
+}
+
+li {
+    color: #FFFFFF;
+}
+
+.df {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hhhh {
+    width: 100px;
+    height: 50px;
+    background-color: transparent;
+    color: #FFFFFF;
+    border: none;
+}
+
+.text01 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    font-size: 64px;
+    margin: 175px;
+    text-shadow: 2px 2px 5px rgb(202, 201, 201);
+
+}
+
+
+.card {
+    width: 736px;
+    height: 79px;
+    border: 3px solid white;
+    border-radius: 72px;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.tttt {
+    width: 10%;
+    height: 45%;
+    border: none;
+    background-color: #FFFFFF;
+    color: #9B9B9B;
+}
+
+.btn {
+    width: 161px;
+    height: 56px;
+    border: 2px solid;
+    background-color: rgb(0, 0, 0);
+    color: #FFFFFF;
+    border-radius: 100px;
+}
+
+.rang {
+    color: #FFFFFF;
+}
+
+.places {
+    display: flex;
+}
+
+.text h1 {
+    font-size: 54px;
+    color: #FFFFFF;
+    text-shadow: 1px 3px 55px gainsboro;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 260px;
+}
+.block2{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   gap: 30px;
+}
+.card01{
+    width: 30%;
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.card01 h1{
+    text-align: center;
+}
+.card01 p{
+    text-align: center;
+    color: #878787;
+}
+.block3{
+    width: 100%;
+    height: 100%;
+}
+.bfoto{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btext{
+    width: 60%;
+    height: 100%;
+    padding: 205px;
+}
+.btext p{
+    text-align: center;
+}
+.block4{
+    width: 100%;
+    height: 70%;
+}
+.block4 img{
+    width: 100%;
+    height: 100%;
+}
+.block5{
+    width: 100%;
+    height: 100%;
+}
+.h1{
+    color: #878787;
+    text-align: center;
+}
+.h11{
+    font-size: 60px;
+    text-align: center;
+}
+.foto05{
+    width: 100%;
+    height: 87%;
+    display: flex;
+}
+.foto051{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foto052{
+    width: 50%;
+    height: 100%;
+}
+.foto51{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foto52{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.text001 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.foto001 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card01 {
+    width: 422px;
+    height: 414px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 1px 1px 65px gainsboro;
+}
+
+.btn002 {
+    width: 30%;
+    height: 10%;
+    background-color: black;
+    color: #FFFFFF;
+    border-radius: 100px;
+}
+
+.card0001 {
+    width: 90%;
+    height: 85%;
+    border-radius: 20px;
+    box-shadow: 1px 1px 65px gainsboro;
+}
+
+.cfoto {
+    width: 100%;
+    height: 60%;
+}
+
+.cfoto img {
+    width: 100%;
+    height: 100%;
+}
+
+.ctext {
+    width: 100%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.block5 {
+    width: 100%;
+    height: 100%;
+}
+
+.blc1 {
+    width: 100%;
+    height: 55%;
+    background-image: url(./unsplash_TejFa7VW5e4.png);
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.blc1 h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.blc1 p {
+    text-align: center;
+}
+
+.bcard {
+    width: 35%;
+    height: 10%;
+    background-color: #FFFFFF;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.bcard p {
+    color: gainsboro;
+}
+
+.bbtn {
+    width: 30%;
+    height: 80%;
+    border-radius: 100px;
+    background-color: black;
+    color: #FFFFFF;
+}
+
+.blc2 {
+    width: 100%;
+    height: 35%;
+    display: flex;
+}
+
+.blc01 {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.blc02 {
+    width: 20%;
+    height: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.blc03 {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+.blc04 {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.blc3 {
+    width: 100%;
+    height: 10%;
+    background-color: #000000;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blc3 p {
+    font-size: 20px;
+}

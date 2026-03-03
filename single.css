@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.contayner {
+    width: 100%;
+    height: 110vh;
+}
+
+.block1 {
+    width: 100%;
+    height: 100%;
+    background-image: url(./unsplash_NXET8dOlKHU.png);
+    background-size: cover;
+}
+
+.text001 {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    padding: 250px;
+    font-size: 34px;
+    text-shadow: 2px 2px 15px rgb(124, 123, 123);
+}
+
+nav {
+    width: 100%;
+    height: 13%;
+    background-color: #120B0B82;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding: 15px;
+
+}
+
+li {
+    color: #FFFFFF;
+}
+
+.df {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hhhh {
+    width: 100px;
+    height: 50px;
+    background-color: transparent;
+    color: #FFFFFF;
+    border: none;
+}
+
+.block2 {
+    width: 100%;
+    height: 300%;
+    display: flex;
+}
+
+.foto {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 35px;
+    padding: 30px;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+}
+
+.foto p {
+    text-align: center;
+}
+
+.foto h1 {
+    font-size: 36px;
+}
+
+.text {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    padding: 60px;
+    gap: 30px;
+    flex-direction: column;
+}
+
+.card1 {
+    width: 90%;
+    height: 25%;
+    box-shadow: 1px 1px 75px gainsboro;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 12px;
+}
+
+.card2 {
+    width: 90%;
+    height: 15%;
+    box-shadow: 1px 1px 75px gainsboro;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 12px;
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+.card1 p {
+    font-size: 22px;
+}
+
+.cards1 {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+.block3 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.com {
+    width: 815px;
+    height: 275px;
+    border-radius: 12px;
+}
+
+.name {
+    width: 815px;
+    height: 54px;
+    border-radius: 12px;
+}
+
+
+.block5 {
+    width: 100%;
+    height: 100%;
+}
+
+.blc1 {
+    width: 100%;
+    height: 55%;
+    background-image: url(./unsplash_TejFa7VW5e4.png);
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.blc1 h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.blc1 p {
+    text-align: center;
+}
+
+.bcard {
+    width: 35%;
+    height: 10%;
+    background-color: #FFFFFF;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.bcard p {
+    color: gainsboro;
+}
+
+.bbtn {
+    width: 30%;
+    height: 80%;
+    border-radius: 100px;
+    background-color: black;
+    color: #FFFFFF;
+}
+
+.blc2 {
+    width: 100%;
+    height: 35%;
+    display: flex;
+}
+
+.blc01 {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.blc02 {
+    width: 20%;
+    height: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.blc03 {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+.blc04 {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.blc3 {
+    width: 100%;
+    height: 10%;
+    background-color: #000000;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blc3 p {
+    font-size: 20px;
+}

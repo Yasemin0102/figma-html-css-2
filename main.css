@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.contayner {
+    width: 100%;
+    height: 110vh;
+}
+
+.block1 {
+    width: 100%;
+    height: 100%;
+    background-image: url(./suitcase-travel-summer-holidays-vacation-travelers-luggage\ 1.png);
+    background-size: cover;
+}
+
+nav {
+    width: 100%;
+    height: 13%;
+    background-color: rgba(9, 17, 105, 0.522);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    padding: 15px;
+
+}
+
+li {
+    color: #FFFFFF;
+}
+
+.df {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hhhh {
+    width: 100px;
+    height: 50px;
+    background-color: transparent;
+    color: #FFFFFF;
+    border: none;
+}
+
+.text {
+    width: 60%;
+    height: 87%;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 35px;
+    gap: 50px;
+}
+
+.text p {
+    color: #CFCFCF;
+}
+
+.text h2 {
+    font-size: 90px;
+}
+
+.card {
+    width: 736px;
+    height: 79px;
+    border: 3px solid white;
+    border-radius: 72px;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.tttt {
+    width: 10%;
+    height: 45%;
+    border: none;
+    background-color: #FFFFFF;
+    color: #9B9B9B;
+}
+
+.btn {
+    width: 161px;
+    height: 56px;
+    border: 2px solid;
+    background-color: rgb(0, 0, 0);
+    color: #FFFFFF;
+    border-radius: 100px;
+}
+
+.rang {
+    color: #FFFFFF;
+}
+
+.places {
+    display: flex;
+}
+.block5 {
+    width: 100%;
+    height: 100%;
+}
+
+.blc1 {
+    width: 100%;
+    height: 55%;
+    background-image: url(./unsplash_TejFa7VW5e4.png);
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.blc1 h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.blc1 p {
+    text-align: center;
+}
+
+.bcard {
+    width: 45%;
+    height: 15%;
+    background-color: #FFFFFF;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 10px;
+}
+
+.bcard p {
+    color: gainsboro;
+}
+
+.bbtn {
+    width: 30%;
+    height: 80%;
+    border-radius: 100px;
+    background-color: black;
+    color: #FFFFFF;
+}
+
+.blc2 {
+    width: 100%;
+    height: 35%;
+    display: flex;
+}
+
+.blc01 {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.blc02 {
+    width: 20%;
+    height: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.blc03 {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+.blc04 {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.blc3 {
+    width: 100%;
+    height: 10%;
+    background-color: #000000;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.blc3 p {
+    font-size: 20px;
+}
+.tyeh{
+    width: 95%;
+    height: 90%;
+    border-radius: 100px;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+.block2{
+    width: 100%;
+    height: 100%;
+    border: 3px solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.block2 h1{
+    text-align: center;
+    font-size: 60px;
+}
